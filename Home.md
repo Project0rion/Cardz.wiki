@@ -7,4 +7,5 @@ Libraries and Frameworks used:
 Design Patterns used:
 
 * Observer (ActivityPresenter <-> PresentedActivity)
-* Factory Method (PresentedActivity -> ConcretePresentedActivity)
+* Factory Method (PresentedActivity.createPresenter())
+* Template Method (ActivityPresenter.inject())
