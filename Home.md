@@ -10,6 +10,7 @@ Separation of concerns achieved with:
 Libraries and Frameworks used:
 
 * Dagger 2 for dependency injection
+* Gson for json serialization
 
 Design Patterns used:
 
